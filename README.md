@@ -3,7 +3,7 @@
 An AI-powered web application for managing pharmaceutical product complaints. 
 
 ### System Design
-![System Design](./diagram.png)
+![System Design](./public/diagram.png)
 
 ---
 
